@@ -1,0 +1,9 @@
+,value
+total_population,253680.0
+pct_negative_trend,3.85
+pct_positive_trend,15.51
+pct_mixed,80.63
+neg_diabetes_rate,25.11
+pos_diabetes_rate,4.21
+relative_risk_ratio,5.96
+model_auc,0.7879
